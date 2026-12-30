@@ -1,0 +1,5 @@
+Deixa eu te falar, tudo ficou corrigido em termos de compilação não dando mais nenmhum erro, 
+mas precisamos fazer pequenos ajustes de tratamento com backend seguro no projeto da pasta:
+'NexusDropshippingFlutter'
+pois está dando erro de backend de forma que $_POST está chegando vazio as vezes, pois fiz um teste acessando o login e o $_POST está chegando vazio, aí estou te encaminhando arquivo '.dart' para te servir de modelo para backend perfeito de um outro aplicativo cujo backend funciona perfeitamente e também estou te enviando o meu arquivo 'functions.php' do meu tema da Wordpress que contém a função 'omni_global_dynamic_router' que trata do router universal usado com backend/ajax para vc se basear e ajustar o backend corretamente nos arquivos principais de backend e qualquer outro arquivo com tratamento de backend para que tratamentos com backends venham funcionar com perfeição, OBS: estou enviando os arquivos na pasta arquivosDeModeloParaBackend.
+
